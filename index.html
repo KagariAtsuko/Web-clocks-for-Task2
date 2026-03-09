@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <h1><span class="emoji" aria-hidden="true">🌎</span> World Clock</h1>
+      <div class="mode-wrap">
+        <label for="displayMode">Display Mode:</label>
+        <select id="displayMode" aria-label="Display mode">
+          <option value="both">Both</option>
+          <option value="digital">Digital Only</option>
+          <option value="analog">Analog Only</option>
+        </select>
+      </div>
+    </header>
+
+    <section id="clockGrid" class="clock-grid" aria-live="polite"></section>
+  </main>
+
+  <template id="clockCardTemplate">
+    <article class="clock-card">
+      <h2 class="city"></h2>
+      <div class="digital-time"></div>
+      <div class="date-line"></div>
+      <div class="analog-wrap">
+        <canvas class="clock-canvas" width="196" height="196"></canvas>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
